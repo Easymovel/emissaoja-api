@@ -1049,6 +1049,15 @@
                   "nome": {
                     "type": "string",
                     "description": "obrigatório para CPF"
+                  },
+                  "emails": {
+                    "type": "array",
+                    "maxItems": 5,
+                    "items": {
+                      "type": "string",
+                      "format": "email"
+                    },
+                    "description": "até 5 e-mails que recebem o PDF e o XML de cada nota emitida para este tomador (opcional)"
                   }
                 }
               }
@@ -1455,6 +1464,15 @@
                   },
                   "atualizar_pela_receita": {
                     "type": "boolean"
+                  },
+                  "emails": {
+                    "type": "array",
+                    "maxItems": 5,
+                    "items": {
+                      "type": "string",
+                      "format": "email"
+                    },
+                    "description": "até 5 e-mails que recebem o PDF e o XML de cada nota emitida para este tomador (opcional)"
                   }
                 }
               }
@@ -1600,6 +1618,15 @@
                   },
                   "atualizar_pela_receita": {
                     "type": "boolean"
+                  },
+                  "emails": {
+                    "type": "array",
+                    "maxItems": 5,
+                    "items": {
+                      "type": "string",
+                      "format": "email"
+                    },
+                    "description": "até 5 e-mails que recebem o PDF e o XML de cada nota emitida para este tomador (opcional)"
                   }
                 }
               }

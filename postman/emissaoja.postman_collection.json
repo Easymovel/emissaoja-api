@@ -182,7 +182,7 @@
             "method": "PUT",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"aliquota_simples\": \"<number>\",\n  \"reg_ap_trib_sn\": 2\n}",
+              "raw": "{\n  \"aliquota_simples\": \"<number>\",\n  \"reg_ap_trib_sn\": 3\n}",
               "options": {
                 "raw": {
                   "headerFamily": "json",
@@ -319,7 +319,7 @@
                     "type": "text/plain"
                   },
                   "key": "ordem",
-                  "value": "nome"
+                  "value": "recentes"
                 }
               ],
               "variable": []
@@ -369,7 +369,7 @@
             "method": "POST",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"documento\": \"<string>\",\n  \"nome\": \"<string>\"\n}",
+              "raw": "{\n  \"documento\": \"<string>\",\n  \"nome\": \"<string>\",\n  \"emails\": [\n    \"<email>\",\n    \"<email>\"\n  ]\n}",
               "options": {
                 "raw": {
                   "headerFamily": "json",
@@ -535,7 +535,7 @@
             "method": "PUT",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"nome\": \"<string>\",\n  \"cep\": \"<string>\",\n  \"endereco\": \"<string>\",\n  \"numero\": \"<string>\",\n  \"complemento\": \"<string>\",\n  \"bairro\": \"<string>\",\n  \"cidade\": \"<string>\",\n  \"estado\": \"<string>\",\n  \"codigo_municipio_ibge\": \"<string>\",\n  \"telefone\": \"<string>\",\n  \"email\": \"<string>\",\n  \"inscricao_municipal\": \"<string>\",\n  \"atualizar_pela_receita\": \"<boolean>\"\n}",
+              "raw": "{\n  \"nome\": \"<string>\",\n  \"cep\": \"<string>\",\n  \"endereco\": \"<string>\",\n  \"numero\": \"<string>\",\n  \"complemento\": \"<string>\",\n  \"bairro\": \"<string>\",\n  \"cidade\": \"<string>\",\n  \"estado\": \"<string>\",\n  \"codigo_municipio_ibge\": \"<string>\",\n  \"telefone\": \"<string>\",\n  \"email\": \"<string>\",\n  \"inscricao_municipal\": \"<string>\",\n  \"atualizar_pela_receita\": \"<boolean>\",\n  \"emails\": [\n    \"<email>\",\n    \"<email>\"\n  ]\n}",
               "options": {
                 "raw": {
                   "headerFamily": "json",
@@ -603,7 +603,7 @@
             "method": "PATCH",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"nome\": \"<string>\",\n  \"cep\": \"<string>\",\n  \"endereco\": \"<string>\",\n  \"numero\": \"<string>\",\n  \"complemento\": \"<string>\",\n  \"bairro\": \"<string>\",\n  \"cidade\": \"<string>\",\n  \"estado\": \"<string>\",\n  \"codigo_municipio_ibge\": \"<string>\",\n  \"telefone\": \"<string>\",\n  \"email\": \"<string>\",\n  \"inscricao_municipal\": \"<string>\",\n  \"atualizar_pela_receita\": \"<boolean>\"\n}",
+              "raw": "{\n  \"nome\": \"<string>\",\n  \"cep\": \"<string>\",\n  \"endereco\": \"<string>\",\n  \"numero\": \"<string>\",\n  \"complemento\": \"<string>\",\n  \"bairro\": \"<string>\",\n  \"cidade\": \"<string>\",\n  \"estado\": \"<string>\",\n  \"codigo_municipio_ibge\": \"<string>\",\n  \"telefone\": \"<string>\",\n  \"email\": \"<string>\",\n  \"inscricao_municipal\": \"<string>\",\n  \"atualizar_pela_receita\": \"<boolean>\",\n  \"emails\": [\n    \"<email>\",\n    \"<email>\"\n  ]\n}",
               "options": {
                 "raw": {
                   "headerFamily": "json",
@@ -647,7 +647,7 @@
                     "type": "text/plain"
                   },
                   "key": "ativos",
-                  "value": "0"
+                  "value": "todos"
                 }
               ],
               "variable": []
@@ -978,7 +978,7 @@
                     "type": "text/plain"
                   },
                   "key": "situacao",
-                  "value": "emitidas"
+                  "value": "todas"
                 },
                 {
                   "disabled": false,
@@ -1053,7 +1053,7 @@
                   "type": "text/plain"
                 },
                 "key": "Idempotency-Key",
-                "value": "p2hCNtJnFY6"
+                "value": "3nTd07cxSkNTm0otXMZdfiBH4WseWVE11UcYDx5OCqbF319"
               },
               {
                 "key": "Content-Type",
@@ -1067,7 +1067,7 @@
             "method": "POST",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"tomador_tipo\": \"pf\",\n  \"tomador_id\": \"<string>\",\n  \"valor\": \"<number>\",\n  \"servico_id\": \"<string>\",\n  \"descricao\": \"<string>\",\n  \"competencia\": \"<date>\",\n  \"retem_iss\": \"<boolean>\",\n  \"aliquota_iss\": \"<number>\",\n  \"municipio_prestacao\": \"<string>\",\n  \"retencoes_federais\": {\n    \"ir\": \"<boolean>\",\n    \"csrf\": \"<boolean>\",\n    \"inss\": \"<boolean>\"\n  },\n  \"confirmo_repeticao\": \"<boolean>\",\n  \"permitir_repetida_de\": \"<string>\"\n}",
+              "raw": "{\n  \"tomador_tipo\": \"pj\",\n  \"tomador_id\": \"<string>\",\n  \"valor\": \"<number>\",\n  \"servico_id\": \"<string>\",\n  \"descricao\": \"<string>\",\n  \"competencia\": \"<date>\",\n  \"retem_iss\": \"<boolean>\",\n  \"aliquota_iss\": \"<number>\",\n  \"municipio_prestacao\": \"<string>\",\n  \"retencoes_federais\": {\n    \"ir\": \"<boolean>\",\n    \"csrf\": \"<boolean>\",\n    \"inss\": \"<boolean>\"\n  },\n  \"confirmo_repeticao\": \"<boolean>\",\n  \"permitir_repetida_de\": \"<string>\"\n}",
               "options": {
                 "raw": {
                   "headerFamily": "json",
@@ -1307,7 +1307,7 @@
             "method": "POST",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"motivo\": \"2\",\n  \"justificativa\": \"<string>\"\n}",
+              "raw": "{\n  \"motivo\": \"1\",\n  \"justificativa\": \"<string>\"\n}",
               "options": {
                 "raw": {
                   "headerFamily": "json",
@@ -1449,7 +1449,7 @@
             "method": "POST",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"tomador_tipo\": \"pf\",\n  \"tomador_id\": \"<string>\",\n  \"valor\": \"<number>\",\n  \"chave_idempotencia\": \"<string>\",\n  \"assinatura_previa\": \"<string>\",\n  \"servico_id\": \"<string>\",\n  \"descricao\": \"<string>\",\n  \"competencia\": \"<date>\",\n  \"retem_iss\": \"<boolean>\",\n  \"aliquota_iss\": \"<number>\",\n  \"municipio_prestacao\": \"<string>\",\n  \"retencoes_federais\": {\n    \"ir\": \"<boolean>\",\n    \"csrf\": \"<boolean>\",\n    \"inss\": \"<boolean>\"\n  },\n  \"confirmo_repeticao\": \"<boolean>\",\n  \"permitir_repetida_de\": \"<string>\"\n}",
+              "raw": "{\n  \"tomador_tipo\": \"pj\",\n  \"tomador_id\": \"<string>\",\n  \"valor\": \"<number>\",\n  \"chave_idempotencia\": \"<string>\",\n  \"assinatura_previa\": \"<string>\",\n  \"servico_id\": \"<string>\",\n  \"descricao\": \"<string>\",\n  \"competencia\": \"<date>\",\n  \"retem_iss\": \"<boolean>\",\n  \"aliquota_iss\": \"<number>\",\n  \"municipio_prestacao\": \"<string>\",\n  \"retencoes_federais\": {\n    \"ir\": \"<boolean>\",\n    \"csrf\": \"<boolean>\",\n    \"inss\": \"<boolean>\"\n  },\n  \"confirmo_repeticao\": \"<boolean>\",\n  \"permitir_repetida_de\": \"<string>\"\n}",
               "options": {
                 "raw": {
                   "headerFamily": "json",
