@@ -182,7 +182,7 @@
             "method": "PUT",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"aliquota_simples\": \"<number>\",\n  \"reg_ap_trib_sn\": 3\n}",
+              "raw": "{\n  \"aliquota_simples\": \"<number>\",\n  \"reg_ap_trib_sn\": 1\n}",
               "options": {
                 "raw": {
                   "headerFamily": "json",
@@ -319,7 +319,7 @@
                     "type": "text/plain"
                   },
                   "key": "ordem",
-                  "value": "recentes"
+                  "value": "nome"
                 }
               ],
               "variable": []
@@ -647,7 +647,7 @@
                     "type": "text/plain"
                   },
                   "key": "ativos",
-                  "value": "todos"
+                  "value": "0"
                 }
               ],
               "variable": []
@@ -697,7 +697,7 @@
             "method": "POST",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"descricao\": \"<string>\",\n  \"c_trib_nac\": \"<string,null>\",\n  \"trib_issqn\": \"tributavel\",\n  \"retem_iss\": \"<boolean>\",\n  \"id\": \"<string>\",\n  \"descricao_da_nota\": \"<string,null>\",\n  \"principal\": \"<boolean>\",\n  \"ativo\": \"<boolean>\",\n  \"c_trib_mun\": \"<string,null>\",\n  \"item_lc116\": \"<string,null>\",\n  \"nbs\": \"<string,null>\",\n  \"tp_oper\": \"<integer,null>\",\n  \"aliquota_iss\": \"<number,null>\"\n}",
+              "raw": "{\n  \"descricao\": \"<string>\",\n  \"c_trib_nac\": \"<string,null>\",\n  \"trib_issqn\": \"nao_incidencia\",\n  \"retem_iss\": \"<boolean>\",\n  \"id\": \"<string>\",\n  \"descricao_da_nota\": \"<string,null>\",\n  \"principal\": \"<boolean>\",\n  \"ativo\": \"<boolean>\",\n  \"c_trib_mun\": \"<string,null>\",\n  \"item_lc116\": \"<string,null>\",\n  \"nbs\": \"<string,null>\",\n  \"tp_oper\": \"<integer,null>\",\n  \"aliquota_iss\": \"<number,null>\"\n}",
               "options": {
                 "raw": {
                   "headerFamily": "json",
@@ -754,7 +754,7 @@
             "method": "PUT",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"id\": \"<string>\",\n  \"descricao\": \"<string>\",\n  \"descricao_da_nota\": \"<string,null>\",\n  \"principal\": \"<boolean>\",\n  \"ativo\": \"<boolean>\",\n  \"c_trib_nac\": \"<string,null>\",\n  \"c_trib_mun\": \"<string,null>\",\n  \"item_lc116\": \"<string,null>\",\n  \"nbs\": \"<string,null>\",\n  \"trib_issqn\": \"nao_incidencia\",\n  \"tp_oper\": \"<integer,null>\",\n  \"retem_iss\": \"<boolean>\",\n  \"aliquota_iss\": \"<number,null>\"\n}",
+              "raw": "{\n  \"id\": \"<string>\",\n  \"descricao\": \"<string>\",\n  \"descricao_da_nota\": \"<string,null>\",\n  \"principal\": \"<boolean>\",\n  \"ativo\": \"<boolean>\",\n  \"c_trib_nac\": \"<string,null>\",\n  \"c_trib_mun\": \"<string,null>\",\n  \"item_lc116\": \"<string,null>\",\n  \"nbs\": \"<string,null>\",\n  \"trib_issqn\": \"tributavel\",\n  \"tp_oper\": \"<integer,null>\",\n  \"retem_iss\": \"<boolean>\",\n  \"aliquota_iss\": \"<number,null>\"\n}",
               "options": {
                 "raw": {
                   "headerFamily": "json",
@@ -811,7 +811,7 @@
             "method": "PATCH",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"id\": \"<string>\",\n  \"descricao\": \"<string>\",\n  \"descricao_da_nota\": \"<string,null>\",\n  \"principal\": \"<boolean>\",\n  \"ativo\": \"<boolean>\",\n  \"c_trib_nac\": \"<string,null>\",\n  \"c_trib_mun\": \"<string,null>\",\n  \"item_lc116\": \"<string,null>\",\n  \"nbs\": \"<string,null>\",\n  \"trib_issqn\": \"nao_incidencia\",\n  \"tp_oper\": \"<integer,null>\",\n  \"retem_iss\": \"<boolean>\",\n  \"aliquota_iss\": \"<number,null>\"\n}",
+              "raw": "{\n  \"id\": \"<string>\",\n  \"descricao\": \"<string>\",\n  \"descricao_da_nota\": \"<string,null>\",\n  \"principal\": \"<boolean>\",\n  \"ativo\": \"<boolean>\",\n  \"c_trib_nac\": \"<string,null>\",\n  \"c_trib_mun\": \"<string,null>\",\n  \"item_lc116\": \"<string,null>\",\n  \"nbs\": \"<string,null>\",\n  \"trib_issqn\": \"tributavel\",\n  \"tp_oper\": \"<integer,null>\",\n  \"retem_iss\": \"<boolean>\",\n  \"aliquota_iss\": \"<number,null>\"\n}",
               "options": {
                 "raw": {
                   "headerFamily": "json",
@@ -951,7 +951,7 @@
                     "type": "text/plain"
                   },
                   "key": "periodo",
-                  "value": "12_meses"
+                  "value": "mes_anterior"
                 },
                 {
                   "disabled": false,
@@ -1053,7 +1053,7 @@
                   "type": "text/plain"
                 },
                 "key": "Idempotency-Key",
-                "value": "3nTd07cxSkNTm0otXMZdfiBH4WseWVE11UcYDx5OCqbF319"
+                "value": "DxOMAsj_4dYFhYR5KQ7SLwjn3aphdlF_OaAi9AGU7vixr7yYCkQjQHiwrCdVOTH"
               },
               {
                 "key": "Content-Type",
@@ -1404,7 +1404,7 @@
             "method": "POST",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"tomador_tipo\": \"pj\",\n  \"tomador_id\": \"<string>\",\n  \"valor\": \"<number>\",\n  \"servico_id\": \"<string>\",\n  \"descricao\": \"<string>\",\n  \"competencia\": \"<date>\",\n  \"retem_iss\": \"<boolean>\",\n  \"aliquota_iss\": \"<number>\",\n  \"municipio_prestacao\": \"<string>\",\n  \"retencoes_federais\": {\n    \"ir\": \"<boolean>\",\n    \"csrf\": \"<boolean>\",\n    \"inss\": \"<boolean>\"\n  }\n}",
+              "raw": "{\n  \"tomador_tipo\": \"pf\",\n  \"tomador_id\": \"<string>\",\n  \"valor\": \"<number>\",\n  \"servico_id\": \"<string>\",\n  \"descricao\": \"<string>\",\n  \"competencia\": \"<date>\",\n  \"retem_iss\": \"<boolean>\",\n  \"aliquota_iss\": \"<number>\",\n  \"municipio_prestacao\": \"<string>\",\n  \"retencoes_federais\": {\n    \"ir\": \"<boolean>\",\n    \"csrf\": \"<boolean>\",\n    \"inss\": \"<boolean>\"\n  }\n}",
               "options": {
                 "raw": {
                   "headerFamily": "json",
@@ -1449,7 +1449,7 @@
             "method": "POST",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"tomador_tipo\": \"pj\",\n  \"tomador_id\": \"<string>\",\n  \"valor\": \"<number>\",\n  \"chave_idempotencia\": \"<string>\",\n  \"assinatura_previa\": \"<string>\",\n  \"servico_id\": \"<string>\",\n  \"descricao\": \"<string>\",\n  \"competencia\": \"<date>\",\n  \"retem_iss\": \"<boolean>\",\n  \"aliquota_iss\": \"<number>\",\n  \"municipio_prestacao\": \"<string>\",\n  \"retencoes_federais\": {\n    \"ir\": \"<boolean>\",\n    \"csrf\": \"<boolean>\",\n    \"inss\": \"<boolean>\"\n  },\n  \"confirmo_repeticao\": \"<boolean>\",\n  \"permitir_repetida_de\": \"<string>\"\n}",
+              "raw": "{\n  \"tomador_tipo\": \"pf\",\n  \"tomador_id\": \"<string>\",\n  \"valor\": \"<number>\",\n  \"chave_idempotencia\": \"<string>\",\n  \"assinatura_previa\": \"<string>\",\n  \"servico_id\": \"<string>\",\n  \"descricao\": \"<string>\",\n  \"competencia\": \"<date>\",\n  \"retem_iss\": \"<boolean>\",\n  \"aliquota_iss\": \"<number>\",\n  \"municipio_prestacao\": \"<string>\",\n  \"retencoes_federais\": {\n    \"ir\": \"<boolean>\",\n    \"csrf\": \"<boolean>\",\n    \"inss\": \"<boolean>\"\n  },\n  \"confirmo_repeticao\": \"<boolean>\",\n  \"permitir_repetida_de\": \"<string>\"\n}",
               "options": {
                 "raw": {
                   "headerFamily": "json",
@@ -1542,6 +1542,51 @@
               }
             ],
             "method": "GET",
+            "body": {}
+          },
+          "response": [],
+          "event": [],
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          }
+        },
+        {
+          "id": "d794eb2e-11e3-50bf-a238-adf78139e96e",
+          "name": "Emitir sem o endereço do cliente um pedido `recusada` pela cidade do CPF (ação `emitir_sem_endereco`)",
+          "request": {
+            "name": "Emitir sem o endereço do cliente um pedido `recusada` pela cidade do CPF (ação `emitir_sem_endereco`)",
+            "description": {},
+            "url": {
+              "path": [
+                "v1",
+                "emissoes",
+                ":id",
+                "sem-endereco"
+              ],
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "query": [],
+              "variable": [
+                {
+                  "type": "any",
+                  "value": "<string>",
+                  "key": "id",
+                  "disabled": false,
+                  "description": {
+                    "content": "(Required) id do pedido",
+                    "type": "text/plain"
+                  }
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "method": "POST",
             "body": {}
           },
           "response": [],

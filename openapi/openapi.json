@@ -4473,6 +4473,182 @@
         ]
       }
     },
+    "/v1/emissoes/{id}/sem-endereco": {
+      "post": {
+        "tags": [
+          "Emissões"
+        ],
+        "operationId": "postEmissoesIdSemEndereco",
+        "summary": "Emitir sem o endereço do cliente um pedido `recusada` pela cidade do CPF (ação `emitir_sem_endereco`)",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "id do pedido"
+          }
+        ],
+        "responses": {
+          "202": {
+            "description": "O mesmo pedido voltou à fila",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "pedido": {
+                      "type": "object",
+                      "properties": {
+                        "id": {
+                          "type": "string",
+                          "description": "UUID do motor"
+                        },
+                        "estado": {
+                          "enum": [
+                            "na_fila",
+                            "emitindo",
+                            "confirmando",
+                            "autorizada",
+                            "recusada",
+                            "incerta"
+                          ]
+                        },
+                        "motivo_code": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "motivo": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "numero": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "chave_acesso": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "consulta_publica_url": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "nota": {
+                          "type": [
+                            "object",
+                            "null"
+                          ],
+                          "properties": {
+                            "origem": {
+                              "type": "string"
+                            },
+                            "id": {
+                              "type": "string",
+                              "description": "UUID do motor"
+                            }
+                          }
+                        },
+                        "acoes": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "proxima_consulta_ms": {
+                          "type": [
+                            "integer",
+                            "null"
+                          ],
+                          "description": "quando consultar de novo"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "`nao_cabe_sem_endereco`",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Erro"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Chave ausente, inválida ou revogada (`chave_invalida`).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Erro"
+                }
+              }
+            }
+          },
+          "402": {
+            "description": "`limite_notas`",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Erro"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "`pedido_nao_encontrado`",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Erro"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "`sem_empresa` (conecte a empresa em `PUT /v1/empresa/credencial`) ou `aceite_pendente`.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Erro"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Limite por minuto (`rate_limited`, cabeçalho `Retry-After`).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Erro"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "chaveApi": []
+          }
+        ]
+      }
+    },
     "/v1/emissoes/{id}/conferir": {
       "post": {
         "tags": [
