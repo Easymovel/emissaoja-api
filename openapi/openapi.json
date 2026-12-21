@@ -3012,6 +3012,11 @@
                     "type": "string",
                     "maxLength": 2000
                   },
+                  "informacoes_complementares": {
+                    "type": "string",
+                    "maxLength": 2000,
+                    "description": "texto livre da nota: pedido de compra, chamado…"
+                  },
                   "competencia": {
                     "type": "string",
                     "format": "date"
@@ -3038,6 +3043,83 @@
                       },
                       "inss": {
                         "type": "boolean"
+                      }
+                    }
+                  },
+                  "obra": {
+                    "type": "object",
+                    "description": "onde fica a obra (construção, reforma e afins: 7.02, 7.04, 7.05…), pedida pelo bloqueio obra_nao_identificada: o codigo (CNO) ou o endereço com cep, logradouro, numero (\"S/N\" se não houver) e bairro. Não vale nas notas recorrentes",
+                    "properties": {
+                      "codigo": {
+                        "type": "string",
+                        "maxLength": 30,
+                        "description": "CNO; com ele o endereço é ignorado"
+                      },
+                      "cep": {
+                        "type": "string",
+                        "description": "8 dígitos; a cidade da obra sai dele"
+                      },
+                      "logradouro": {
+                        "type": "string",
+                        "maxLength": 255
+                      },
+                      "numero": {
+                        "type": "string",
+                        "maxLength": 60
+                      },
+                      "bairro": {
+                        "type": "string",
+                        "maxLength": 60
+                      },
+                      "complemento": {
+                        "type": "string",
+                        "maxLength": 156
+                      }
+                    }
+                  },
+                  "evento": {
+                    "type": "object",
+                    "description": "dados do evento (item 12 e subitem 17.10 da lista de serviços: shows, festas, feiras, congressos), pedidos pelo bloqueio evento_nao_identificado. Não vale nas notas recorrentes",
+                    "required": [
+                      "nome",
+                      "inicio",
+                      "fim",
+                      "cep",
+                      "logradouro",
+                      "bairro"
+                    ],
+                    "properties": {
+                      "nome": {
+                        "type": "string",
+                        "maxLength": 255
+                      },
+                      "inicio": {
+                        "type": "string",
+                        "format": "date"
+                      },
+                      "fim": {
+                        "type": "string",
+                        "format": "date"
+                      },
+                      "cep": {
+                        "type": "string",
+                        "description": "8 dígitos"
+                      },
+                      "logradouro": {
+                        "type": "string",
+                        "maxLength": 255
+                      },
+                      "numero": {
+                        "type": "string",
+                        "maxLength": 60
+                      },
+                      "bairro": {
+                        "type": "string",
+                        "maxLength": 60
+                      },
+                      "complemento": {
+                        "type": "string",
+                        "maxLength": 156
                       }
                     }
                   },
@@ -3777,6 +3859,11 @@
                     "type": "string",
                     "maxLength": 2000
                   },
+                  "informacoes_complementares": {
+                    "type": "string",
+                    "maxLength": 2000,
+                    "description": "texto livre da nota: pedido de compra, chamado…"
+                  },
                   "competencia": {
                     "type": "string",
                     "format": "date"
@@ -3803,6 +3890,83 @@
                       },
                       "inss": {
                         "type": "boolean"
+                      }
+                    }
+                  },
+                  "obra": {
+                    "type": "object",
+                    "description": "onde fica a obra (construção, reforma e afins: 7.02, 7.04, 7.05…), pedida pelo bloqueio obra_nao_identificada: o codigo (CNO) ou o endereço com cep, logradouro, numero (\"S/N\" se não houver) e bairro. Não vale nas notas recorrentes",
+                    "properties": {
+                      "codigo": {
+                        "type": "string",
+                        "maxLength": 30,
+                        "description": "CNO; com ele o endereço é ignorado"
+                      },
+                      "cep": {
+                        "type": "string",
+                        "description": "8 dígitos; a cidade da obra sai dele"
+                      },
+                      "logradouro": {
+                        "type": "string",
+                        "maxLength": 255
+                      },
+                      "numero": {
+                        "type": "string",
+                        "maxLength": 60
+                      },
+                      "bairro": {
+                        "type": "string",
+                        "maxLength": 60
+                      },
+                      "complemento": {
+                        "type": "string",
+                        "maxLength": 156
+                      }
+                    }
+                  },
+                  "evento": {
+                    "type": "object",
+                    "description": "dados do evento (item 12 e subitem 17.10 da lista de serviços: shows, festas, feiras, congressos), pedidos pelo bloqueio evento_nao_identificado. Não vale nas notas recorrentes",
+                    "required": [
+                      "nome",
+                      "inicio",
+                      "fim",
+                      "cep",
+                      "logradouro",
+                      "bairro"
+                    ],
+                    "properties": {
+                      "nome": {
+                        "type": "string",
+                        "maxLength": 255
+                      },
+                      "inicio": {
+                        "type": "string",
+                        "format": "date"
+                      },
+                      "fim": {
+                        "type": "string",
+                        "format": "date"
+                      },
+                      "cep": {
+                        "type": "string",
+                        "description": "8 dígitos"
+                      },
+                      "logradouro": {
+                        "type": "string",
+                        "maxLength": 255
+                      },
+                      "numero": {
+                        "type": "string",
+                        "maxLength": 60
+                      },
+                      "bairro": {
+                        "type": "string",
+                        "maxLength": 60
+                      },
+                      "complemento": {
+                        "type": "string",
+                        "maxLength": 156
                       }
                     }
                   }
@@ -3986,6 +4150,11 @@
                     "type": "string",
                     "maxLength": 2000
                   },
+                  "informacoes_complementares": {
+                    "type": "string",
+                    "maxLength": 2000,
+                    "description": "texto livre da nota: pedido de compra, chamado…"
+                  },
                   "competencia": {
                     "type": "string",
                     "format": "date"
@@ -4012,6 +4181,83 @@
                       },
                       "inss": {
                         "type": "boolean"
+                      }
+                    }
+                  },
+                  "obra": {
+                    "type": "object",
+                    "description": "onde fica a obra (construção, reforma e afins: 7.02, 7.04, 7.05…), pedida pelo bloqueio obra_nao_identificada: o codigo (CNO) ou o endereço com cep, logradouro, numero (\"S/N\" se não houver) e bairro. Não vale nas notas recorrentes",
+                    "properties": {
+                      "codigo": {
+                        "type": "string",
+                        "maxLength": 30,
+                        "description": "CNO; com ele o endereço é ignorado"
+                      },
+                      "cep": {
+                        "type": "string",
+                        "description": "8 dígitos; a cidade da obra sai dele"
+                      },
+                      "logradouro": {
+                        "type": "string",
+                        "maxLength": 255
+                      },
+                      "numero": {
+                        "type": "string",
+                        "maxLength": 60
+                      },
+                      "bairro": {
+                        "type": "string",
+                        "maxLength": 60
+                      },
+                      "complemento": {
+                        "type": "string",
+                        "maxLength": 156
+                      }
+                    }
+                  },
+                  "evento": {
+                    "type": "object",
+                    "description": "dados do evento (item 12 e subitem 17.10 da lista de serviços: shows, festas, feiras, congressos), pedidos pelo bloqueio evento_nao_identificado. Não vale nas notas recorrentes",
+                    "required": [
+                      "nome",
+                      "inicio",
+                      "fim",
+                      "cep",
+                      "logradouro",
+                      "bairro"
+                    ],
+                    "properties": {
+                      "nome": {
+                        "type": "string",
+                        "maxLength": 255
+                      },
+                      "inicio": {
+                        "type": "string",
+                        "format": "date"
+                      },
+                      "fim": {
+                        "type": "string",
+                        "format": "date"
+                      },
+                      "cep": {
+                        "type": "string",
+                        "description": "8 dígitos"
+                      },
+                      "logradouro": {
+                        "type": "string",
+                        "maxLength": 255
+                      },
+                      "numero": {
+                        "type": "string",
+                        "maxLength": 60
+                      },
+                      "bairro": {
+                        "type": "string",
+                        "maxLength": 60
+                      },
+                      "complemento": {
+                        "type": "string",
+                        "maxLength": 156
                       }
                     }
                   },
